@@ -1,0 +1,43 @@
+package com.interviewdemo.orderservice.repository;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.interviewdemo.orderservice.entity.Order;
+
+
+public class OrderRepo {
+public List<Order> getAllOrderDetails() {
+		
+		List<Order> productList=new ArrayList<>();
+		Order product1=new Order();
+		product1.setId(1);
+		product1.setProductName("product1");
+		
+		
+		Order product2=new Order();
+		product2.setId(2);
+		product2.setProductName("product2");
+		
+		Order product3=new Order();
+		product3.setId(3);
+		product3.setProductName("product3");
+		
+		Order product4=new Order();
+		product4.setId(4);
+		product4.setProductName("product4");
+		
+		Order product5=new Order();
+		product5.setId(5);
+		product5.setProductName("product5");
+		
+		
+		productList.add(product1);
+		productList.add(product2);
+		productList.add(product3);
+		productList.add(product4);
+		productList.add(product5);
+		
+		return productList;
+	}
+}

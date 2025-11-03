@@ -1,0 +1,5 @@
+package com.interviewdemo.userservice.entity;
+
+public class User {
+
+}

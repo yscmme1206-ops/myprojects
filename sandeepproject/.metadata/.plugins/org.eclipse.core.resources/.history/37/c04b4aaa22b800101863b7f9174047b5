@@ -1,0 +1,5 @@
+package com.interviewdemo.masterservice.controller;
+
+public class MasterController {
+
+}

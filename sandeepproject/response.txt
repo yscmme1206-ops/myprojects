@@ -1,0 +1,100 @@
+{
+    "1": [
+        {
+            "id": 1,
+            "productName": "product1",
+            "userId": 1,
+            "userDetails": {
+                "id": 1,
+                "name": "user1",
+                "email": "user1.gmail.com",
+                "address": "hyd"
+            }
+        },
+        {
+            "id": 7,
+            "productName": "product7",
+            "userId": 1,
+            "userDetails": {
+                "id": 1,
+                "name": "user1",
+                "email": "user1.gmail.com",
+                "address": "hyd"
+            }
+        }
+    ],
+    "2": [
+        {
+            "id": 4,
+            "productName": "product4",
+            "userId": 2,
+            "userDetails": {
+                "id": 2,
+                "name": "user2",
+                "email": "user2.gmail.com",
+                "address": "hyd"
+            }
+        },
+        {
+            "id": 6,
+            "productName": "product6",
+            "userId": 2,
+            "userDetails": {
+                "id": 2,
+                "name": "user2",
+                "email": "user2.gmail.com",
+                "address": "hyd"
+            }
+        },
+        {
+            "id": 8,
+            "productName": "product8",
+            "userId": 2,
+            "userDetails": {
+                "id": 2,
+                "name": "user2",
+                "email": "user2.gmail.com",
+                "address": "hyd"
+            }
+        }
+    ],
+    "3": [
+        {
+            "id": 2,
+            "productName": "product2",
+            "userId": 3,
+            "userDetails": {
+                "id": 3,
+                "name": "user3",
+                "email": "user3.gmail.com",
+                "address": "hyd"
+            }
+        }
+    ],
+    "4": [
+        {
+            "id": 5,
+            "productName": "product5",
+            "userId": 4,
+            "userDetails": {
+                "id": 4,
+                "name": "user4",
+                "email": "user4.gmail.com",
+                "address": "hyd"
+            }
+        }
+    ],
+    "5": [
+        {
+            "id": 3,
+            "productName": "product3",
+            "userId": 5,
+            "userDetails": {
+                "id": 5,
+                "name": "user5",
+                "email": "user5.gmail.com",
+                "address": "hyd"
+            }
+        }
+    ]
+}

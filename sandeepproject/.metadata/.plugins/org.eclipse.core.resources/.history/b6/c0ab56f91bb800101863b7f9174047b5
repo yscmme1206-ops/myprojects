@@ -1,0 +1,5 @@
+package com.interviewdemo.userservice.service;
+
+public class UserService {
+
+}

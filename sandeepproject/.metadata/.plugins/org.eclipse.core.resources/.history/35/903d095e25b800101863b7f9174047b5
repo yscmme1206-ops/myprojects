@@ -1,0 +1,5 @@
+package com.interviewdemo.masterservice.Exception;
+
+public class AsyncExceptionHandler {
+
+}

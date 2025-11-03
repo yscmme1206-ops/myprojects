@@ -1,0 +1,5 @@
+package com.interviewdemo.masterservice.config;
+
+public class AsyncConfig {
+
+}

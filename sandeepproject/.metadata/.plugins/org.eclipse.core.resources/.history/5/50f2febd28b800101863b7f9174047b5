@@ -1,0 +1,5 @@
+package com.interviewdemo.orderservice.repository;
+
+public class OrderRepo {
+
+}

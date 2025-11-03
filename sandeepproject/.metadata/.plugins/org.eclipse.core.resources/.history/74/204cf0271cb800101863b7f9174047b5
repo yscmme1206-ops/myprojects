@@ -1,0 +1,13 @@
+package com.interviewdemo.userservice.repository;
+
+import com.interviewdemo.userservice.service.Optional;
+import com.interviewdemo.userservice.service.User;
+
+public class UserRepo {
+
+	public Optional<User> getAllUserDetails() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

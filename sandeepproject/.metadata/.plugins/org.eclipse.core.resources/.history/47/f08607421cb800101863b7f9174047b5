@@ -1,0 +1,23 @@
+package com.interviewdemo.userservice.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.interviewdemo.userservice.response.UserResponse;
+
+@Service
+public class UserService {
+	 @Autowired
+	    private UserRepo userRepo;
+
+	    @Autowired
+	    private ModelMapper mapper;
+
+	    public UserResponse getAllUserDetails() {
+	        Optional<User> employee = userRepo.getAllUserDetails();
+	        UserResponse uerResponse = mapper.map(employee, UserResponse.class);
+	        return employeeResponse;
+	    }
+
+		
+}

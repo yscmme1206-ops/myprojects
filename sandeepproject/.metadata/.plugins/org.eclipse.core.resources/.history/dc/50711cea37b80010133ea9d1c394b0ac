@@ -1,0 +1,14 @@
+package com.interviewdemo.masterservice.response;
+
+public class MergedResponse {
+      private UserResponse userResponse;
+      private OrderResponse orderResponse;
+      
+	public MergedResponse(UserResponse userResponse, OrderResponse orderResponse) {
+		super();
+		this.userResponse = userResponse;
+		this.orderResponse = orderResponse;
+	}
+      
+      
+}

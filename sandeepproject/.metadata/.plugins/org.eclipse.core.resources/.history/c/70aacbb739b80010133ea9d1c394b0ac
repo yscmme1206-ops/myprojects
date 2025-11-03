@@ -1,0 +1,17 @@
+package com.interviewdemo.masterservice.response;
+
+import java.util.List;
+
+public class MergedResponse {
+      private List<UserResponse> userResponse;
+      private List<OrderResponse> orderResponse;
+      
+	public MergedResponse(List<UserResponse> userResponse, List<OrderResponse> orderResponse) {
+		this.userResponse = userResponse;
+		this.orderResponse = orderResponse;
+	}
+      
+	
+      
+      
+}

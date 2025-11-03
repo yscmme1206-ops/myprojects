@@ -1,0 +1,14 @@
+package com.interviewdemo.orderservice.service;
+
+import java.util.List;
+
+import com.interviewdemo.orderservice.response.OrderResponse;
+
+public class OrderService {
+
+	public List<OrderResponse> getAllOrderDetails() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

@@ -1,0 +1,5 @@
+package com.interviewdemo.masterservice.response;
+
+public class OrderResponse {
+
+}

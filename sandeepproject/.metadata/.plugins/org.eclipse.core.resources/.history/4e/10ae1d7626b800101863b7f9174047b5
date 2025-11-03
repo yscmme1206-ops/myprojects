@@ -1,0 +1,29 @@
+package com.interviewdemo.masterservice.controller;
+
+
+import java.util.concurrent.CompletableFuture;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.interviewdemo.masterservice.service.MasterService;
+
+@RestController
+public class MasterController {
+	
+	@Autowired
+    private MasterService masterService;
+    
+    @GetMapping("/fetchData")
+    private ResponseEntity getUserswithProductDetails()  {
+    	
+    	CompletableFuture<String> nameFuture = masterService.getUserDetails();
+    	//return null;
+        return ResponseEntity.status(HttpStatus.OK).body(nameFuture);
+    }
+    
+
+}

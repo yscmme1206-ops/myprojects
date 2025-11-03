@@ -1,0 +1,26 @@
+package com.interviewdemo.masterservice.service;
+
+import java.util.concurrent.CompletableFuture;
+
+import org.springframework.scheduling.annotation.Async;
+import org.springframework.stereotype.Service;
+import org.springframework.web.reactive.function.client.WebClient;
+import com.interviewdemo.masterservice.*;;
+@Service
+public class MasterService {
+	
+	private final WebClient userClient;
+	
+	public MasterService(WebClient.Builder webClientBuilder) {
+		userClient=webClientBuilder.baseUrl("http://localhost:8081").build();
+	}
+	
+	@Async("asyncExecutor")
+	  public CompletableFuture<List<UserResponse>> getUserDetails() {
+	    
+	    return userClient.get().uri("/users").retrieve().bodyToMono(String.class).toFuture();
+	  }
+
+	  
+	
+}

@@ -1,0 +1,14 @@
+package com.interviewdemo.userservice.repository;
+
+import java.util.Optional;
+
+import com.interviewdemo.userservice.entity.User;
+
+public class UserRepo {
+
+	public Optional<User> getAllUserDetails() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

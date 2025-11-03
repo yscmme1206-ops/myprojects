@@ -1,0 +1,18 @@
+package com.interviewdemo.orderservice.configuration;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.context.annotation.Bean;
+
+import com.interviewdemo.orderservice.service.OrderService;
+
+public class OrderConfig {
+	@Bean
+    public OrderService userBean() {
+        return new OrderService();
+    }
+
+    @Bean
+    public ModelMapper modelMapperBean() {
+        return new ModelMapper();
+    }
+}

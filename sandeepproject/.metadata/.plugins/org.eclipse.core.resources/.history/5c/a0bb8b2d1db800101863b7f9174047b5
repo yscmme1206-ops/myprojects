@@ -1,0 +1,18 @@
+package com.interviewdemo.userservice.configuration;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.context.annotation.Bean;
+
+import com.interviewdemo.userservice.service.UserService;
+
+public class UserConfig {
+	@Bean
+    public UserService userBean() {
+        return new UserService();
+    }
+
+    @Bean
+    public ModelMapper modelMapperBean() {
+        return new ModelMapper();
+    }
+}

@@ -1,0 +1,5 @@
+package com.interviewdemo.userservice.repository;
+
+public class UserRepo {
+
+}
